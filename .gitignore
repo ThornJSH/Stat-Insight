@@ -1,0 +1,32 @@
+# API Keys & Local Configuration
+.env
+.statagent_config.json
+
+# Python Virtual Environment
+venv/
+.venv/
+env/
+
+# PyInstaller / Build Outputs
+build/
+dist/
+*.spec
+
+# Portable Distribution Packages (Large Binaries)
+StatAgent_v1.1/
+StatAgent_v1.1.zip
+
+# Python Cache & Compiled Files
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# User Data / Logs / Temporary Sessions
+data/sessions/*
+!data/sessions/.gitkeep
+
+# System files
+.DS_Store
+Thumbs.db
